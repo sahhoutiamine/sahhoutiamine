@@ -1,0 +1,10 @@
+Amine SAHHOUTI • GitHub profile
+
+The banner uses the portrait and LinkedIn QR code from Amine's portfolio.
+The animation is self-contained and uses SVG and CSS.
+
+Manrope, Space Grotesk and Caveat are distributed under the SIL Open Font License. The font notices are included in this folder.
+
+The technology logos come from Devicon (https://github.com/devicons/devicon), via @devicon/react, and Simple Icons (https://simpleicons.org). Several colors were adjusted to keep the logos visible against navy. The logos belong to their respective owners.
+
+The navigation includes Lucide icons. The astronaut and Earth artwork were generated for this design. The spacecraft and calendar animation are original SVG artwork. The README loads the GitHub Streak Stats card by DenverCoder1 from streak-stats.demolab.com.

@@ -1,51 +1,40 @@
-<div align="center">
-  <h1 align="center">Hello World!</h1>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Mobile+App+Developer;Creative+Coder;Open+Source+Enthusiast" alt="Typing SVG" />
-  
-  <br/>
-  
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWw5OHRiZzFobWlzZ2NnM2lkYml2NmxudHEyNGtkNXJ5OWpkNjFoZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9Y1wF3wx1Dex8w9wxL/giphy.gif" width="300" alt="coding gif" />
-</div>
+<a name="top"></a>
 
-<br/>
+<!-- PORTFOLIO_URL — Paste your website URL into the first empty href below. -->
+<!-- Keep the neighboring picture links together so the artwork stays continuous. -->
+<p align="center"><a href=""><picture><source media="(max-width: 640px)" srcset="./assets/amine/hero-mobile.svg" /><img align="top" width="100%" src="./assets/amine/hero.svg" alt="Hi, I’m Amine SAHHOUTI. AI Engineering Student and Full-Stack &amp; Mobile Developer in Safi, Morocco. Available for work. View portfolio." /></picture></a><br /><a href="#github-statistics"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-stats-mobile.svg" /><img align="top" width="25%" src="./assets/amine/nav-stats.svg" alt="Statistics" /></picture></a><a href="#tech-stack"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-tools-mobile.svg" /><img align="top" width="25%" src="./assets/amine/nav-tools.svg" alt="Tech stack" /></picture></a><a href="#github-activity"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-activity-mobile.svg" /><img align="top" width="25%" src="./assets/amine/nav-activity.svg" alt="Activity" /></picture></a><a href="#contact"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-write-mobile.svg" /><img align="top" width="25%" src="./assets/amine/nav-write.svg" alt="Contact" /></picture></a></p>
 
-<h3 align="center">Tech Stack</h3>
+## GitHub statistics
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,java,kotlin,dart,c,cpp,cs" alt="Languages" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,flutter,firebase,mysql,sqlite,git,github,vscode,androidstudio,godot" alt="Tools & Frameworks" />
-</div>
-
-<br/>
-
-<h3 align="center">GitHub Statistics</h3>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=sahhoutiamine&theme=dracula&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://github.com/sahhoutiamine)
-
-</div>
-
-<br/>
-
-<!-- QUOTE_START -->
-<div align="center">
-  <a href="https://github.com/sahhoutiamine">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=4000&pause=6000&color=F8F8F2&background=00000000&center=true&vCenter=true&width=800&height=50&lines=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20fast.%20%E2%80%93%20Kent%20Beck;Software%3A%20The%20part%20that%20you%20can%20only%20curse%20at.;Fix%20the%20cause%2C%20not%20the%20symptom.%20%E2%80%93%20Steve%20McConnell;Things%20aren%E2%80%99t%20always%20%23000000%20and%20%23FFFFFF;Hardware%3A%20The%20part%20of%20a%20computer%20that%20you%20can%20kick.;Deleted%20code%20is%20debugged%20code.%20%E2%80%93%20Jeff%20Sickel;Knowledge%20is%20power.%20%E2%80%93%20Francis%20Bacon;To%20err%20is%20human%2C%20to%20forgive%20divine%2C%20but%20to%20git%20revert%20is%20easier.;6%20months%20in%20the%20lab%20can%20save%20you%201%20hour%20in%20the%20library.;If%20at%20first%20you%20don%27t%20succeed%2C%20call%20it%20version%201.0.;Talk%20is%20cheap.%20Show%20me%20the%20code.%20%E2%80%93%20Linus%20Torvalds;Programming%20is%2010%25%20coding%20and%2090%25%20googling.;Computers%20are%20fast%3B%20programmers%20keep%20it%20slow.;Don%27t%20comment%20bad%20code%20-%20rewrite%20it.%20%E2%80%93%20Brian%20Kernighan;Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%E2%80%99s%20bad.;Are%20you%20a%20semicolon%3F%20Because%20you%20break%20everything.;Real%20programmers%20count%20from%200.;It%E2%80%99s%20not%20a%20bug%20%E2%80%93%20it%E2%80%99s%20an%20undocumented%20feature.;It%20works%20on%20my%20machine.;Why%20do%20Java%20programmers%20wear%20glasses%3F%20Because%20they%20don%27t%20C%23.;It%20works.%20Don%E2%80%99t%20touch%20it.;Programmer%3A%20An%20organism%20that%20turns%20caffeine%20into%20code.;Code%20never%20lies%2C%20comments%20sometimes%20do.%20%E2%80%93%20Ron%20Jeffries;The%20only%20way%20to%20go%20fast%2C%20is%20to%20go%20well.%20-%20Robert%20C.%20Martin;Simplicity%20is%20the%20ultimate%20sophistication.%20%E2%80%93%20Leonardo%20da%20Vinci;If%20you%20think%20math%20is%20hard%2C%20try%20web%20design.%20%E2%80%93%20Trish%20Parr;One%20man%E2%80%99s%20crappy%20software%20is%20another%20man%E2%80%99s%20full-time%20job.;First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.%20%E2%80%93%20John%20Johnson;Software%20is%20eating%20the%20world.%20%E2%80%93%20Marc%20Andreessen;Simplicity%20is%20the%20soul%20of%20efficiency.%20%E2%80%93%20Austin%20Freeman" alt="Typing SVG" />
+<p align="center">
+  <a href="https://github.com/sahhoutiamine?tab=overview">
+    <picture>
+      <source media="(max-width: 640px)" srcset="https://streak-stats.demolab.com/?user=sahhoutiamine&amp;hide_border=false&amp;border_radius=13&amp;background=080F1D&amp;border=23406A&amp;stroke=213959&amp;ring=4D83FF&amp;fire=73DBFF&amp;currStreakNum=F3F7FF&amp;sideNums=F3F7FF&amp;currStreakLabel=76B7FF&amp;sideLabels=BBD6FF&amp;dates=91A6C4&amp;date_format=M%20j%5B%2C%20Y%5D" />
+      <img width="100%" src="https://streak-stats.demolab.com/?user=sahhoutiamine&amp;hide_border=false&amp;border_radius=13&amp;background=080F1D&amp;border=23406A&amp;stroke=213959&amp;ring=4D83FF&amp;fire=73DBFF&amp;currStreakNum=F3F7FF&amp;sideNums=F3F7FF&amp;currStreakLabel=76B7FF&amp;sideLabels=BBD6FF&amp;dates=91A6C4&amp;date_format=M%20j%5B%2C%20Y%5D&amp;card_width=680" alt="Amine’s GitHub statistics — total contributions, current streak and longest streak" />
+    </picture>
   </a>
-</div>
-<!-- QUOTE_END -->
+</p>
 
-<br/>
-<br/>
+## Tech stack
 
-<h3 align="center">Contribution Graph</h3>
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="./assets/amine/stack-mobile.svg" />
+    <img width="100%" src="./assets/amine/stack.svg" alt="AI &amp; data — Python, PyTorch, TensorFlow, Keras, Hugging Face, LangChain, LangGraph, vLLM, NumPy, pandas, scikit-learn, Matplotlib, YOLO, Airflow, MLflow, Streamlit. Web &amp; APIs — JavaScript, TypeScript, React, Vue.js, Tailwind CSS, Vite, PHP, Laravel, FastAPI, HTML, CSS, Node.js. Mobile &amp; languages — Flutter, Dart, Kotlin, React Native, Java, C, C++, C#. Databases &amp; tools — PostgreSQL, MySQL, SQLite, MongoDB, Firebase, Docker, NGINX, Git, GitHub, GitHub Actions, Postman, VS Code, Android Studio, Godot" />
+  </picture>
+</p>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahhoutiamine/sahhoutiamine/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahhoutiamine/sahhoutiamine/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sahhoutiamine/sahhoutiamine/output/pacman-contribution-graph.svg">
-</picture>
-</div>
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/sahhoutiamine?tab=overview">
+    <picture>
+      <source media="(max-width: 640px)" srcset="./assets/amine/flight-mobile.svg" />
+      <img src="./assets/amine/flight.svg" width="100%" alt="A spacecraft loops around Amine’s GitHub contribution calendar. Open GitHub activity." />
+    </picture>
+  </a>
+</p>
+
+<a name="contact"></a>
+
+<p align="center"><a href="mailto:aminesahhouti@gmail.com"><picture><source media="(max-width: 640px)" srcset="./assets/amine/contact-mobile.svg" /><img align="top" width="100%" src="./assets/amine/contact.svg" alt="Let’s talk. Email Amine Sahhouti." /></picture></a><br /><a href="mailto:aminesahhouti@gmail.com"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-email-mobile.svg" /><img align="top" width="22%" src="./assets/amine/nav-email.svg" alt="Email aminesahhouti@gmail.com" /></picture></a><a href="https://www.linkedin.com/in/amine-sahhouti-a7578b402/"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-linkedin-mobile.svg" /><img align="top" width="22%" src="./assets/amine/nav-linkedin.svg" alt="LinkedIn · Amine Sahhouti" /></picture></a><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-location-mobile.svg" /><img align="top" width="46%" src="./assets/amine/nav-location.svg" alt="Safi, Morocco" /></picture><a href="#top"><picture><source media="(max-width: 640px)" srcset="./assets/amine/nav-top-mobile.svg" /><img align="top" width="10%" src="./assets/amine/nav-top.svg" alt="Back to top" /></picture></a></p>
